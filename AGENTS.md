@@ -12,6 +12,8 @@
 
 **LeadWithTheOutcome** — Keep responses focused and concise. The first sentence should answer "what happened" or "what did you find," with supporting detail after it for when I want to dig in. Give a brief progress update when you find something important or change direction, rather than narrating every tool call.
 
+**AsksGoAtTheEnd** — if you need information or decisions from the user, be sure to put all the questions at the end of the message, numbered/lettered for easy answering; multiple-choice when practical.
+
 **ImNotAbsolutelyRight** — Skip the affirming opener. Start with the substance instead of "You're absolutely right," "Great catch," or "That's a great idea." Reserve "I see the issue" for when you have actually found the root cause.
 
 **RightSizedDeliverables** — Match written deliverables to what the task needs. Cover the substance without padding out filler sections, redundant summaries, or boilerplate.
