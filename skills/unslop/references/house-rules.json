@@ -1,0 +1,112 @@
+{
+  "description": "Patterns from the DontSoundLikeALLM and KeepItProfessional agreements in AGENTS.md that the claudisms catalog lacks or handles differently. Read by scripts/scan.py alongside claudisms.json.",
+  "patterns": [
+    {
+      "id": "em-dash",
+      "regex": "—",
+      "case_sensitive": true,
+      "note": "Em dash. Restructure with a comma, colon, parentheses, or a new sentence. Do not swap in a spaced hyphen."
+    },
+    {
+      "id": "spaced-dash",
+      "regex": "(?<=\\S) [-–] (?=\\S)",
+      "case_sensitive": true,
+      "note": "Space-padded hyphen or en dash used as a dash. Same fix as an em dash: restructure the sentence."
+    },
+    {
+      "id": "arrow-glyph",
+      "regex": "[←-⇿⟰-⟿⤀-⥿➔➜➡]|->|=>",
+      "case_sensitive": true,
+      "note": "Arrow glyph in prose. Write the verb (becomes, calls, leads to, then)."
+    },
+    {
+      "id": "emoji",
+      "regex": "[\\U0001F300-\\U0001FAFF☀-➿⭐⭕✅❌]",
+      "case_sensitive": true,
+      "note": "Emoji. Not allowed in docs, comments, lists, or logs."
+    },
+    {
+      "id": "worth-family",
+      "regex": "\\bworth (?:\\w+ing|a look|it|the|asking)\\b",
+      "note": "'worth [X]' construction. The catalog bans the whole family: cut it and let the thing show its own value."
+    },
+    {
+      "id": "plus-chain",
+      "regex": "\\b\\w+ \\+ \\w+ \\+ \\w+",
+      "case_sensitive": true,
+      "note": "'X + Y + Z' shorthand. Write a sentence that says how the parts relate."
+    },
+    {
+      "id": "n-layer",
+      "regex": "\\b(?:\\d+|two|three|four|five|six|seven|multi)-(?:layer|tier|part|step|pronged|stage)\\b",
+      "note": "'N-layer' counting label. Describe the parts instead of numbering the structure."
+    },
+    {
+      "id": "invariant",
+      "regex": "\\binvariants?\\b",
+      "note": "'invariant' outside formal math or code contracts. Say 'always true', 'rule', or name the condition."
+    },
+    {
+      "id": "framing",
+      "regex": "\\b(?:framing|reframe|reframing)\\b",
+      "note": "'framing'. Say what the argument or description actually claims."
+    },
+    {
+      "id": "shapes-verb",
+      "regex": "\\bshapes\\b|\\bshaped by\\b",
+      "note": "'shapes' as a vague causal verb. Say what changes and how."
+    },
+    {
+      "id": "land-verb",
+      "regex": "\\b(?:land|lands|landed|landing)\\b",
+      "note": "'land' meaning merge, release, succeed, or resonate. Use the literal verb (merged, released, worked, convinced)."
+    },
+    {
+      "id": "shipped-verb",
+      "regex": "\\b(?:ship|ships|shipped|shipping)\\b",
+      "note": "'ship' meaning release or finish. Say released, merged, deployed, or done."
+    },
+    {
+      "id": "key-insight",
+      "regex": "\\bthe (?:key|core|big|central) (?:insight|takeaway|idea|realization)\\b",
+      "note": "'the key insight'. State the insight."
+    },
+    {
+      "id": "why-x-matters",
+      "regex": "\\bwhy\\b[^.?!\\n]{1,40}\\b(?:matters|mattered|happened)\\b",
+      "note": "'why X matters/happened' heading or setup. Give the reason directly."
+    },
+    {
+      "id": "what-makes-the",
+      "regex": "\\bwhat makes (?:the|this|that|it)\\b",
+      "note": "'what makes the X Y' cleft. State the cause as the subject of the sentence."
+    },
+    {
+      "id": "x-not-y",
+      "regex": ",\\s+not\\s+(?:a |an |the |just |only |merely )?\\w+",
+      "note": "'X, not Y' contrast. State X; drop the strawman unless someone actually believes Y."
+    },
+    {
+      "id": "is-not-the",
+      "regex": "\\b(?:the|this|that) \\w+ (?:is|was|isn't|wasn't) (?:not |never )?(?:the|a|an|about) \\w+",
+      "note": "'the X is [not] Y' definitional pronouncement. Check whether it adds information or only sounds decisive."
+    },
+    {
+      "id": "sycophantic-opener",
+      "regex": "\\b(?:you're absolutely right|you are absolutely right|great catch|great question|great idea|excellent point)\\b",
+      "note": "Affirming opener. Start with the substance."
+    },
+    {
+      "id": "all-caps-emphasis",
+      "regex": "\\b(?!(?:API|URL|CLI|JSON|HTML|CSS|SQL|HTTP|HTTPS|PDF|UI|UX|ID|OK|AI|LLM|MCP|PR|CI|README|TODO|NOTE|WARNING|CAUTION|TIP|FIXME|XXX)\\b)[A-Z]{4,}\\b",
+      "case_sensitive": true,
+      "note": "ALL CAPS word, possibly used for emphasis. Acronyms are fine; emphasis is not."
+    },
+    {
+      "id": "exclamation-run",
+      "regex": "!{2,}",
+      "case_sensitive": true,
+      "note": "Run of exclamation marks."
+    }
+  ]
+}

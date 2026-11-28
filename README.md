@@ -62,6 +62,7 @@ The blocks that are large but only situationally needed, kept out of the always-
 - **`memory-bank`** — the `_memory/` schema, how to set one up for a project, and how to keep it current. Bundles the `currentTaskState.md` template.
 - **`interactive-planning`** — the one-question-at-a-time elicitation prompt behind `.ip`.
 - **`handoff`** — the briefing behind `.cn`, for moving work into a fresh chat. Its output is written to the agent picking the work up rather than as a recap for you, so the sections are operative: what to read and in what order, the state inherited, the scope and where to stop, the standing constraints, and the definition of done.
+- **`unslop`** reviews or rewrites prose to remove LLM writing tells. It bundles a snapshot of the [claudisms](https://github.com/joshwand/claudisms/tree/jw-additions) catalog (CC0), a pattern file for the DontSoundLikeALLM agreement, and a standard-library scanner that lists candidate phrases for the agent to judge.
 
 ## Structured memory
 
