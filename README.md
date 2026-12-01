@@ -74,18 +74,6 @@ Memory goes in `_memory/`, laid out as the `memory-bank` skill describes. To set
 
 Agents with their own automatic memory still benefit from this one when handing work between sessions, and for context you want to curate by hand.
 
-## Workflow
-
-### Starting a project
-
-Run `.ip <the goal of the project>` to plan it interactively, then ask the agent to set up a memory bank from the result. On an existing codebase, let the agent read widely first.
-
-### Day to day
-
-1. `.m <your current goal>` to load memory and start work.
-2. Build.
-3. `.ts` to record task state before the context gets long, or `.cn` to write a handoff for a fresh session. `.mc` in the new session loads memory and continues.
-4. `.um` when something the next session needs to know has changed.
 
 ## Related tools
 
