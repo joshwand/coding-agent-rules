@@ -61,7 +61,7 @@ When a project has no `_memory/` yet, create the tree above. Two ways to fill it
 
 **If the project already has code**, don't write placeholder files. Read the repo first — README, package manifests, directory layout, entry points, CI config, existing docs — and write `basicTruths/` from what you actually find. A `repoStructure.md` derived from the real tree is worth more than six stub files. Say plainly which files you had to guess at, and ask about anything the code can't tell you: why the project exists, who it's for, what's deliberately out of scope.
 
-**If the project is new or you're starting from an idea**, run the `interactive-planning` skill first and write the resulting spec into `projectScope.md` and `productContext.md`. The rest can stay thin until there's something to describe.
+**If the project is new or you're starting from an idea**, work out a spec with the user first and write it into `projectScope.md` and `productContext.md`. The rest can stay thin until there's something to describe.
 
 Either way: create `currentState/currentTaskState.md` from `templates/currentTaskState.md`, leave `currentEpic.md` as a short stub until there's an actual epic, and create the four `knowledgeBase/` subdirectories empty (add `.gitkeep` files if the project tracks empty directories).
 

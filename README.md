@@ -56,7 +56,6 @@ The aliases let you steer with very little typing: `.c` to continue, `.v` to ver
 ### `skills/`
 
 - **`memory-bank`**: the `_memory/` directory layout, how to set one up for a project, and how to keep it current. Includes the `currentTaskState.md` template.
-- **`interactive-planning`**: the one-question-at-a-time spec interview behind `.ip`.
 - **`handoff`**: the briefing behind `.cn`, for moving work into a fresh session. The agent writes it for whoever picks the work up next: what to read and in what order, the current state, the scope and where to stop, the standing constraints, and the definition of done.
 - **`session-transcripts`**: searches and reads past Claude Code sessions stored under `~/.claude/projects/`, for questions like "what did we decide about X" or "find the session where I set up the migrations". Includes a Python script and a note on the transcript format.
 - **`unslop`**: reviews or rewrites prose to remove LLM writing tells. Includes a snapshot of the [claudisms](https://github.com/joshwand/claudisms/tree/jw-additions) catalog (CC0), a pattern file for the DontSoundLikeALLM agreement, and a standard-library scanner that lists candidate phrases for the agent to judge.
