@@ -49,9 +49,9 @@ The rules, grouped by topic:
 - **Memory**: when to read the `_memory/` directory, and how it differs from the agent's built-in task tracking.
 - **Command and prompt aliases**: short tokens for common instructions.
 
-Every agreement has a name, so you can point to one when the agent breaks it: "NoSyntheticData", "you're doing NoLazyPatternMatching again", or `.rrr AskUserForStrategyChoices` to have the agent re-read it.
+Every agreement has a name, so you can point to one when the agent breaks it: "NoSyntheticData", "you're doing NoLazyPatternMatching again".
 
-The aliases let you steer with very little typing: `.c` to continue, `.v` to verify, `.ts` to update task state, `.ip` to plan interactively, `.cn` to write a handoff. Some aliases point straight at a named agreement (`.pi` for ProveItToMe, `.nd` for ItsNotDoneUntilItCompletelyWorks), so the alias table also works as an index. Type `.?` to have the agent list them all.
+The aliases let you steer with very little typing: `.c` to continue, `.v` to verify.  Type `.?` to have the agent list them all.
 
 ### `skills/`
 
