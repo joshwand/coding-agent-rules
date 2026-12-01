@@ -7,3 +7,5 @@ repomix-output.md
 repomix-output.xml
 .cursorindexingignore
 .venv
+**/*.pyc
+.tool-versions
