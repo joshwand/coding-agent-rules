@@ -73,36 +73,12 @@ Shorthand I use in prompts. When a message is one of these tokens, expand it as 
 
 ```
 .c                  continue
-.                   see attached logs/content
-
+.                   see attached logs/content, or just continue
 .r                  run it yourself
 .v                  verify that the work you have done is correct and works as expected
 .pi                 ProveItToMe
 .nd, .ndy, .ynd     ItsNotDoneUntilItCompletelyWorks
 .nyr, .inar, .ynar  ImNotAbsolutelyRight
 .rj                 repeat ("reinject") my goals, plan, and instructions into the conversation
-.rrr <optional-arg> re-read the rules files, or the named agreement if <arg> is given
-.dr, .ds            don't start new instances of running processes; anything already running
-                    will pick up the changes automatically
 
-.?                  list commands, prompt aliases, and the named agreements
-```
-
-# Prompt aliases
-
-These expand into a prompt rather than a one-line instruction. They take space-delimited arguments, treating quoted items as a single argument.
-
-```
-.ip <idea>          Interactive Planning — use the `interactive-planning` skill
-.cn                 write a standalone briefing for the next agent to continue this work.
-                    it will not have access to this conversation, only the memory and
-                    codebase — use the `handoff` skill
-.m <arg>            load memory, then do <arg>:
-                    npx repomix --quiet --include _memory/ --ignore _memory/knowledgeBase --style markdown --stdout
-.mc                 .m, then .c — for moving a too-long chat into a fresh one
-.um                 update memory — use the `memory-bank` skill
-.ts                 update _memory/currentState/currentTaskState.md with the current state and
-                    progress, including previous attempts and their outcomes. Update
-                    currentEpic.md and theBacklog.md if applicable. Leave enough detail that a
-                    new agent can pick the task up where you left off.
 ```
